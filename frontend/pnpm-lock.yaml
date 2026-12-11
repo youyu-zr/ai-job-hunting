@@ -56,7 +56,7 @@ importers:
         version: 1.3.3(rollup@4.14.2)(vite@5.2.8(@types/node@20.12.7))
       vite-plugin-md:
         specifier: ^0.21.5
-        version: 0.21.5(@vitejs/plugin-vue@5.0.4(vite@5.2.8(@types/node@20.12.7))(vue@3.4.21(typescript@5.4.5)))(happy-dom@8.9.0)(supports-color@7.2.0)(vite@5.2.8(@types/node@20.12.7))
+        version: 0.21.5(@vitejs/plugin-vue@5.0.4(vite@5.2.8(@types/node@20.12.7))(vue@3.4.21(typescript@5.4.5)))(supports-color@7.2.0)(vite@5.2.8(@types/node@20.12.7))
       vite-plugin-monkey:
         specifier: ^3.5.1
         version: 3.5.2(vite@5.2.8(@types/node@20.12.7))
@@ -816,8 +816,8 @@ packages:
   concat-map@0.0.1:
     resolution: {integrity: sha512-/Srv4dswyQNBfohGpz9o6Yb3Gz3SrUDqBH5rTuhGR7ahtlbYKnVxw2bCFMRljaA7EXHaXZ8wsHdodFvbkhKmqg==}
 
-  cross-spawn@7.0.3:
-    resolution: {integrity: sha512-iRDPJKUPVEND7dHPO8rkbOnPpyDygcDFtWjpeWNCgy8WP2rXcxXL8TskReQl6OrB2G7+UJrags1q15Fudc7G6w==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   crypt@0.0.2:
@@ -2054,7 +2054,7 @@ snapshots:
   '@jsdevtools/ez-spawn@3.0.4':
     dependencies:
       call-me-maybe: 1.0.2
-      cross-spawn: 7.0.3
+      cross-spawn: 7.1.2
       string-argv: 0.3.2
       type-detect: 4.1.0
 
@@ -2294,21 +2294,20 @@ snapshots:
       - '@vue/composition-api'
       - vue
 
-  '@yankeeinlondon/builder-api@1.4.1(@vitejs/plugin-vue@5.0.4(vite@5.2.8(@types/node@20.12.7))(vue@3.4.21(typescript@5.4.5)))(happy-dom@8.9.0)(supports-color@7.2.0)(vite@5.2.8(@types/node@20.12.7))':
+  '@yankeeinlondon/builder-api@1.4.1(@vitejs/plugin-vue@5.0.4(vite@5.2.8(@types/node@20.12.7))(vue@3.4.21(typescript@5.4.5)))(supports-color@7.2.0)(vite@5.2.8(@types/node@20.12.7))':
     dependencies:
       '@types/markdown-it': 12.2.3
       '@yankeeinlondon/happy-wrapper': 2.10.1(supports-color@7.2.0)
       fp-ts: 2.16.9
-      inferred-types: 0.37.6(happy-dom@8.9.0)(supports-color@7.2.0)
+      inferred-types: 0.37.6
       markdown-it: 13.0.2
-      vite-plugin-md: 0.22.5(@vitejs/plugin-vue@5.0.4(vite@5.2.8(@types/node@20.12.7))(vue@3.4.21(typescript@5.4.5)))(happy-dom@8.9.0)(supports-color@7.2.0)(vite@5.2.8(@types/node@20.12.7))
+      vite-plugin-md: 0.22.5(@vitejs/plugin-vue@5.0.4(vite@5.2.8(@types/node@20.12.7))(vue@3.4.21(typescript@5.4.5)))(supports-color@7.2.0)(vite@5.2.8(@types/node@20.12.7))
     transitivePeerDependencies:
       - '@edge-runtime/vm'
       - '@vitejs/plugin-vue'
       - '@vitest/browser'
       - '@vitest/ui'
       - encoding
-      - happy-dom
       - jsdom
       - less
       - lightningcss
@@ -2319,26 +2318,13 @@ snapshots:
       - terser
       - vite
 
-  '@yankeeinlondon/gray-matter@6.2.1(happy-dom@8.9.0)(supports-color@7.2.0)':
+  '@yankeeinlondon/gray-matter@6.2.1':
     dependencies:
-      inferred-types: 0.37.6(happy-dom@8.9.0)(supports-color@7.2.0)
+      inferred-types: 0.37.6
       js-yaml: 4.1.0
       kind-of: 6.0.3
       section-matter: 1.0.0
       strip-bom-string: 1.0.0
-    transitivePeerDependencies:
-      - '@edge-runtime/vm'
-      - '@vitest/browser'
-      - '@vitest/ui'
-      - happy-dom
-      - jsdom
-      - less
-      - lightningcss
-      - sass
-      - stylus
-      - sugarss
-      - supports-color
-      - terser
 
   '@yankeeinlondon/happy-wrapper@2.10.1(supports-color@7.2.0)':
     dependencies:
@@ -2434,7 +2420,7 @@ snapshots:
     dependencies:
       bumpp: 8.2.1
       callsites: 4.2.0
-      inferred-types: 0.37.6(happy-dom@8.9.0)(supports-color@7.2.0)
+      inferred-types: 0.37.6
       vitest: 0.25.8(happy-dom@8.9.0)(supports-color@7.2.0)
     transitivePeerDependencies:
       - '@edge-runtime/vm'
@@ -2547,7 +2533,7 @@ snapshots:
 
   concat-map@0.0.1: {}
 
-  cross-spawn@7.0.3:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -2746,7 +2732,7 @@ snapshots:
 
   execa@5.1.1:
     dependencies:
-      cross-spawn: 7.0.3
+      cross-spawn: 7.1.2
       get-stream: 6.0.1
       human-signals: 2.1.0
       is-stream: 2.0.1
@@ -2758,7 +2744,7 @@ snapshots:
 
   execa@7.2.0:
     dependencies:
-      cross-spawn: 7.0.3
+      cross-spawn: 7.1.2
       get-stream: 6.0.1
       human-signals: 4.3.1
       is-stream: 3.0.0
@@ -2886,22 +2872,9 @@ snapshots:
     dependencies:
       safer-buffer: 2.1.2
 
-  inferred-types@0.37.6(happy-dom@8.9.0)(supports-color@7.2.0):
+  inferred-types@0.37.6:
     dependencies:
       brilliant-errors: 0.7.3(happy-dom@8.9.0)(supports-color@7.2.0)
-    transitivePeerDependencies:
-      - '@edge-runtime/vm'
-      - '@vitest/browser'
-      - '@vitest/ui'
-      - happy-dom
-      - jsdom
-      - less
-      - lightningcss
-      - sass
-      - stylus
-      - sugarss
-      - supports-color
-      - terser
 
   inherits@2.0.4: {}
 
@@ -3132,7 +3105,7 @@ snapshots:
   native-dash@1.25.0(happy-dom@8.9.0)(supports-color@7.2.0):
     dependencies:
       brilliant-errors: 0.7.3(happy-dom@8.9.0)(supports-color@7.2.0)
-      inferred-types: 0.37.6(happy-dom@8.9.0)(supports-color@7.2.0)
+      inferred-types: 0.37.6
     transitivePeerDependencies:
       - '@edge-runtime/vm'
       - '@vitest/browser'
@@ -3512,10 +3485,10 @@ snapshots:
     transitivePeerDependencies:
       - rollup
 
-  vite-plugin-md@0.21.5(@vitejs/plugin-vue@5.0.4(vite@5.2.8(@types/node@20.12.7))(vue@3.4.21(typescript@5.4.5)))(happy-dom@8.9.0)(supports-color@7.2.0)(vite@5.2.8(@types/node@20.12.7)):
+  vite-plugin-md@0.21.5(@vitejs/plugin-vue@5.0.4(vite@5.2.8(@types/node@20.12.7))(vue@3.4.21(typescript@5.4.5)))(supports-color@7.2.0)(vite@5.2.8(@types/node@20.12.7)):
     dependencies:
-      '@yankeeinlondon/builder-api': 1.4.1(@vitejs/plugin-vue@5.0.4(vite@5.2.8(@types/node@20.12.7))(vue@3.4.21(typescript@5.4.5)))(happy-dom@8.9.0)(supports-color@7.2.0)(vite@5.2.8(@types/node@20.12.7))
-      '@yankeeinlondon/gray-matter': 6.2.1(happy-dom@8.9.0)(supports-color@7.2.0)
+      '@yankeeinlondon/builder-api': 1.4.1(@vitejs/plugin-vue@5.0.4(vite@5.2.8(@types/node@20.12.7))(vue@3.4.21(typescript@5.4.5)))(supports-color@7.2.0)(vite@5.2.8(@types/node@20.12.7))
+      '@yankeeinlondon/gray-matter': 6.2.1
       '@yankeeinlondon/happy-wrapper': 2.10.1(supports-color@7.2.0)
       markdown-it: 13.0.2
       source-map-js: 1.2.0
@@ -3526,7 +3499,6 @@ snapshots:
       - '@vitest/browser'
       - '@vitest/ui'
       - encoding
-      - happy-dom
       - jsdom
       - less
       - lightningcss
@@ -3536,11 +3508,11 @@ snapshots:
       - supports-color
       - terser
 
-  vite-plugin-md@0.22.5(@vitejs/plugin-vue@5.0.4(vite@5.2.8(@types/node@20.12.7))(vue@3.4.21(typescript@5.4.5)))(happy-dom@8.9.0)(supports-color@7.2.0)(vite@5.2.8(@types/node@20.12.7)):
+  vite-plugin-md@0.22.5(@vitejs/plugin-vue@5.0.4(vite@5.2.8(@types/node@20.12.7))(vue@3.4.21(typescript@5.4.5)))(supports-color@7.2.0)(vite@5.2.8(@types/node@20.12.7)):
     dependencies:
       '@vitejs/plugin-vue': 5.0.4(vite@5.2.8(@types/node@20.12.7))(vue@3.4.21(typescript@5.4.5))
-      '@yankeeinlondon/builder-api': 1.4.1(@vitejs/plugin-vue@5.0.4(vite@5.2.8(@types/node@20.12.7))(vue@3.4.21(typescript@5.4.5)))(happy-dom@8.9.0)(supports-color@7.2.0)(vite@5.2.8(@types/node@20.12.7))
-      '@yankeeinlondon/gray-matter': 6.2.1(happy-dom@8.9.0)(supports-color@7.2.0)
+      '@yankeeinlondon/builder-api': 1.4.1(@vitejs/plugin-vue@5.0.4(vite@5.2.8(@types/node@20.12.7))(vue@3.4.21(typescript@5.4.5)))(supports-color@7.2.0)(vite@5.2.8(@types/node@20.12.7))
+      '@yankeeinlondon/gray-matter': 6.2.1
       '@yankeeinlondon/happy-wrapper': 2.10.1(supports-color@7.2.0)
       markdown-it: 13.0.2
       source-map-js: 1.2.0
@@ -3550,7 +3522,6 @@ snapshots:
       - '@vitest/browser'
       - '@vitest/ui'
       - encoding
-      - happy-dom
       - jsdom
       - less
       - lightningcss
@@ -3563,7 +3534,7 @@ snapshots:
   vite-plugin-monkey@3.5.2(vite@5.2.8(@types/node@20.12.7)):
     dependencies:
       acorn-walk: 8.3.2
-      cross-spawn: 7.0.3
+      cross-spawn: 7.1.2
       htmlparser2: 9.1.0
       magic-string: 0.30.9
       mrmime: 1.0.1
